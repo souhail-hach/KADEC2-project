@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KADEC - Solutions Intégrées</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="container">
+            <a href="#home" class="logo">KADEC</a>
+            <ul class="nav-links">
+                <li><a href="#home">Accueil</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">À propos</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <h1>KADEC</h1>
+            <h2>Solutions Intégrées pour Votre Projet</h2>
+            <p>Markets Numériques | Design Intérieur/Extérieur | 2D vers 3D | Études Structurelles | VRD</p>
+            <a href="#contact" class="btn">Contactez-nous</a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Nos Services</h2>
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card">
+                    <div class="service-img" style="background-image: url('marketnumériquekadec.jpg');"></div>
+                    <h3>Markets Numériques</h3>
+                    <p>Solutions digitales sur mesure pour booster votre présence en ligne et atteindre vos objectifs commerciaux.</p>
+                </div>
+                
+                <!-- Service 2 -->
+                <div class="service-card">
+                    <div class="service-img" style="background-image: url('design\ int\ et\ ext\ kadec.jpg');"></div>
+                    <h3>Design Intérieur & Extérieur</h3>
+                    <p>Créations esthétiques et fonctionnelles pour transformer vos espaces de vie et de travail.</p>
+                </div>
+                
+                <!-- Service 3 -->
+                <div class="service-card">
+                    <div class="service-img" style="background-image: url('2D\ en\ 3D.jpg');"></div>
+                    <h3>Transformation 2D vers 3D</h3>
+                    <p>Donnez vie à vos plans avec des rendus 3D réalistes pour mieux visualiser vos projets.</p>
+                </div>
+                
+                <!-- Service 4 -->
+                <div class="service-card">
+                    <div class="service-img" style="background-image: url('etudes\ structurelles.jpg');"></div>
+                    <h3>Études Structurelles</h3>
+                    <p>Analyses et calculs techniques pour garantir la solidité et la durabilité de vos constructions.</p>
+                </div>
+                
+                <!-- Service 5 -->
+                <div class="service-card">
+                    <div class="service-img" style="background-image: url('etudes\ VRD.jpeg');"></div>
+                    <h3>Études VRD</h3>
+                    <p>Conception des réseaux divers (voirie, réseaux, divers) pour vos projets d'aménagement.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="about-overlay"></div>
+        <div class="container">
+            <h2 class="section-title">À propos de KADEC</h2>
+            <div class="about-content">
+                <p>KADEC est une entreprise marocaine spécialisée dans plusieurs domaines d'expertise qui accompagnent vos projets de conception à réalisation.</p>
+                <p>Fondée sur des principes d'innovation, de qualité et de satisfaction client, notre équipe pluridisciplinaire met son savoir-faire à votre service.</p>
+                <p>Nous combinons créativité et technicité pour répondre aux défis les plus exigeants dans nos différents domaines d'intervention.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contactez-nous</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Nos coordonnées</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Adresse: TanTan, Maroc</p>
+                    <p><i class="fas fa-phone"></i> Téléphone: +212 6 63 20 30 28</p>
+                    <p><i class="fas fa-envelope"></i> Email: contact@kadec.ma</p>
+                    
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <form id="contact-form" class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Votre nom" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Votre email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="phone" name="phone" placeholder="Votre téléphone">
+                    </div>
+                    <div class="form-group">
+                        <select id="service" name="service">
+                            <option value="">Service intéressé</option>
+                            <option value="market">Markets Numériques</option>
+                            <option value="design">Design Intérieur/Extérieur</option>
+                            <option value="3d">Transformation 2D vers 3D</option>
+                            <option value="structure">Études Structurelles</option>
+                            <option value="vrd">Études VRD</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" placeholder="Votre message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Envoyer</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>KADEC</h3>
+                    <p>Solutions intégrées pour vos projets</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Liens rapides</h4>
+                    <ul>
+                        <li><a href="#home">Accueil</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#about">À propos</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-services">
+                    <h4>Nos services</h4>
+                    <ul>
+                        <li>Markets Numériques</li>
+                        <li>Design Intérieur/Extérieur</li>
+                        <li>2D vers 3D</li>
+                        <li>Études Structurelles</li>
+                        <li>Études VRD</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 KADEC. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>
